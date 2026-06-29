@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kautilya AI | Cross-Border Compliance Auditor</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container nav-wrapper">
+            <div class="logo">Kautilya<span>AI</span></div>
+            <nav>
+                <ul>
+                    <li><a href="#features" class="nav-link">Features</a></li>
+                    <li><a href="#jurisdictions" class="nav-link">Jurisdictions</a></li>
+                    <li><a href="#docs" class="nav-link">Documentation</a></li>
+                </ul>
+            </nav>
+            <div>
+                <button id="themeToggle" class="cta-btn-secondary" style="margin-right: 12px; padding: 8px 12px;">Toggle Mode</button>
+                <a href="#dropZoneContainer" class="cta-btn" id="navCta">Launch Auditor</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero-section">
+            <div class="badge" id="liveBadge">DSOC 2026 Special Edition</div>
+            <h1>Strategic Cross-Border Tax & <span>Regulatory Intelligence</span></h1>
+            <p class="hero-desc">An automated compliance audit engine engineered for global enterprises, startups, and cross-border digital commerce. Map regulatory risks across multiple jurisdictions instantly.</p>
+            
+            <div class="hero-buttons">
+                <button class="cta-btn" id="mainCta">Start Live Audit</button>
+                <a href="#docs" class="cta-btn-secondary">Read Framework Docs</a>
+            </div>
+
+            <div class="dashboard-preview" id="dropZoneContainer">
+                <div class="preview-header">
+                    <div class="window-dots">
+                        <div class="dot"></div>
+                        <div class="dot"></div>
+                        <div class="dot"></div>
+                    </div>
+                    <div class="browser-url">console.kautilya.ai/modular-gateways</div>
+                    <div class="live-node-text" style="font-size: 10px; font-weight: 700; color: #f59e0b; letter-spacing: 1px;">SELECT PROCESSING MODULE</div>
+                </div>
+                
+                <div class="module-selection-grid" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; padding: 20px; background: rgba(0,0,0,0.2);">
+                    <div class="module-gate-card" id="gateTelemetry" style="background: #111827; border: 1px solid rgba(255,255,255,0.05); padding: 18px; border-radius: 8px; text-align: left; display: flex; flex-direction: column; justify-content: space-between;">
+                        <div>
+                            <div class="gate-icon" style="font-size: 24px; margin-bottom: 10px;">📊</div>
+                            <h3 style="font-size: 14px; font-weight: 600; color: #fff; margin-bottom: 6px;">Nexus Threat Telemetry</h3>
+                            <p style="font-size: 11px; color: #9ca3af; line-height: 1.4; margin-bottom: 12px;">Ingest dynamic transaction sheets to compute boundary violations and cross-border fiscal thresholds automatically.</p>
+                        </div>
+                        <a href="dashboard.html" class="gate-action-btn" style="display: block; text-align: center; background: rgba(245, 158, 11, 0.1); color: #f59e0b; border: 1px solid rgba(245, 158, 11, 0.2); text-decoration: none; padding: 8px; border-radius: 4px; font-size: 12px; font-weight: 600;">Launch Telemetry</a>
+                    </div>
+
+                    <div class="module-gate-card" id="gateInterrogator" style="background: #111827; border: 1px solid rgba(255,255,255,0.05); padding: 18px; border-radius: 8px; text-align: left; display: flex; flex-direction: column; justify-content: space-between;">
+                        <div>
+                            <div class="gate-icon" style="font-size: 24px; margin-bottom: 10px;">🔍</div>
+                            <h3 style="font-size: 14px; font-weight: 600; color: #fff; margin-bottom: 6px;">NLP Contract Interrogator</h3>
+                            <p style="font-size: 11px; color: #9ca3af; line-height: 1.4; margin-bottom: 12px;">Upload global SLAs and master service agreements to audit systemic data risk and isolation compliance vulnerabilities.</p>
+                        </div>
+                        <a href="contract.html" class="gate-action-btn" style="display: block; text-align: center; background: rgba(59, 130, 246, 0.1); color: #3b82f6; border: 1px solid rgba(59, 130, 246, 0.2); text-decoration: none; padding: 8px; border-radius: 4px; font-size: 12px; font-weight: 600;">Launch Interrogator</a>
+                    </div>
+
+                    <div class="module-gate-card" id="gateLedger" style="background: #111827; border: 1px solid rgba(255,255,255,0.05); padding: 18px; border-radius: 8px; text-align: left; display: flex; flex-direction: column; justify-content: space-between;">
+                        <div>
+                            <div class="gate-icon" style="font-size: 24px; margin-bottom: 10px;">🛡️</div>
+                            <h3 style="font-size: 14px; font-weight: 600; color: #fff; margin-bottom: 6px;">Autonomous Regulatory Ledger</h3>
+                            <p style="font-size: 11px; color: #9ca3af; line-height: 1.4; margin-bottom: 12px;">Track live bank remittances against FEMA protocols and cross-border trade guidelines in real-time execution.</p>
+                        </div>
+                        <a href="ledger.html" class="gate-action-btn" style="display: block; text-align: center; background: rgba(16, 185, 129, 0.1); color: #10b981; border: 1px solid rgba(16, 185, 129, 0.2); text-decoration: none; padding: 8px; border-radius: 4px; font-size: 12px; font-weight: 600;">Launch Ledger</a>
+                    </div>
+                </div>
+
+                <div class="preview-grid" style="display: grid; grid-template-columns: 200px 1fr; gap: 16px; border-top: 1px solid rgba(255,255,255,0.05); padding: 20px; background: rgba(0,0,0,0.1); text-align: left;">
+                    <div class="preview-sidebar" style="display: flex; flex-direction: column; gap: 8px; border-right: 1px solid rgba(255,255,255,0.05); padding-right: 12px;">
+                        <div class="sidebar-item active" style="display: flex; align-items: center; gap: 8px; padding: 8px; border-radius: 4px; background: rgba(245, 158, 11, 0.05); color: #f59e0b; font-size: 12px; font-weight: 500;">
+                            <span>🌌</span> Sovereign Node v1.0
+                        </div>
+                        <div class="sidebar-item" style="display: flex; align-items: center; gap: 8px; padding: 8px; border-radius: 4px; color: #6b7280; font-size: 12px;">
+                            <span>📡</span> FEMA Realtime Ingest
+                        </div>
+                        <div class="sidebar-item" style="display: flex; align-items: center; gap: 8px; padding: 8px; border-radius: 4px; color: #6b7280; font-size: 12px;">
+                            <span>🔑</span> GDPR Isolation Vault
+                        </div>
+                        <div class="sidebar-item" style="display: flex; align-items: center; gap: 8px; padding: 8px; border-radius: 4px; color: #6b7280; font-size: 12px;">
+                            <span>🎛️</span> Matrix Quantizer
+                        </div>
+                    </div>
+                    <div class="preview-content" style="display: flex; flex-direction: column; gap: 16px;">
+                        <div class="content-block-large" id="uploadStatus" style="background: rgba(0,0,0,0.3); border: 2px dashed rgba(255,255,255,0.08); border-radius: 6px; padding: 24px; text-align: center; color: #9ca3af; font-size: 13px;">
+                            <div style="font-size: 24px; margin-bottom: 6px;">📁</div>
+                            <strong style="color: #fff; display: block; margin-bottom: 2px;">Drag & Drop Master Document Core</strong>
+                            Drop cross-border contract, invoice, or financial log here to trigger Kautilya AI Audit
+                        </div>
+                        <div class="content-row" style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+                            <div class="content-block-small" style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.05); border-radius: 6px; padding: 12px; display: flex; flex-direction: column; justify-content: space-between; height: 100px;">
+                                <div style="display: flex; flex-direction: column; gap: 2px;">
+                                    <span style="font-size: 9px; font-weight: 700; color: #f59e0b; background: rgba(245, 158, 11, 0.1); padding: 2px 6px; border-radius: 3px; width: max-content;">SYSTEM CALIBRATION</span>
+                                    <h4 style="font-size: 12px; font-weight: 600; color: #fff;">Predictive Velocity Vector</h4>
+                                </div>
+                                <div class="mock-graph-bars" style="display: flex; align-items: flex-end; gap: 6px; height: 30px;">
+                                    <div class="mock-bar" style="flex-grow:1; background: rgba(245, 158, 11, 0.3); height: 40%; border-radius: 1px;"></div>
+                                    <div class="mock-bar" style="flex-grow:1; background: rgba(245, 158, 11, 0.3); height: 65%; border-radius: 1px;"></div>
+                                    <div class="mock-bar" style="flex-grow:1; background: rgba(245, 158, 11, 0.3); height: 85%; border-radius: 1px;"></div>
+                                    <div class="mock-bar" style="flex-grow:1; background: rgba(245, 158, 11, 0.3); height: 50%; border-radius: 1px;"></div>
+                                    <div class="mock-bar" style="flex-grow:1; background: rgba(245, 158, 11, 0.3); height: 95%; border-radius: 1px;"></div>
+                                </div>
+                            </div>
+                            <div class="content-block-small" style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.05); border-radius: 6px; padding: 12px; display: flex; flex-direction: column; justify-content: space-between; height: 100px;">
+                                <div style="display: flex; flex-direction: column; gap: 2px;">
+                                    <span style="font-size: 9px; font-weight: 700; color: #10b981; background: rgba(16, 185, 129, 0.1); padding: 2px 6px; border-radius: 3px; width: max-content;">ISOLATION SECURE</span>
+                                    <h4 style="font-size: 12px; font-weight: 600; color: #fff;">Data Sovereign Node Status</h4>
+                                </div>
+                                <div class="node-status-stat">
+                                    <span style="font-size: 20px; font-weight: 700; color: #10b981;">99.42%</span>
+                                    <p style="font-size: 10px; color: #6b7280; margin: 0;">Local sandbox active monitoring security score</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="section-padding">
+            <div class="section-header">
+                <h2>Engineered for High-Stakes Compliance</h2>
+                <p>Advanced architectural modules built to eliminate cross-border legal liabilities.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Nexus Threat Heatmap</h3>
+                    <p>Real-time telemetry mapping of global revenue streams against changing local tax boundaries to prevent unexpected permanent establishment liabilities.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔍</div>
+                    <h3>NLP Contract Interrogator</h3>
+                    <p>Granular parsing of international SLAs, master services agreements, and vendor documents to isolate structural non-compliance indicators instantly.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🛡️</div>
+                    <h3>Regulatory Ledger</h3>
+                    <p>Autonomous synchronization with international trade laws, tracking filing protocols and compliance parameters without manual monitoring.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="jurisdictions" class="section-padding">
+            <div class="section-header">
+                <h2>Global Framework Framework Coverage</h2>
+                <p>Active auditing modules across leading international legal matrices.</p>
+            </div>
+            <table class="jurisdiction-table">
+                <thead>
+                    <tr>
+                        <th>Region / Economic Zone</th>
+                        <th>Compliance Architecture</th>
+                        <th>Audit Operational State</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>European Union (EU)</strong></td>
+                        <td>Cross-Border VAT & GDPR Data Frameworks</td>
+                        <td><span class="status-indicator status-active">Active Engine</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>United States (US)</strong></td>
+                        <td>State-Level Nexus Thresholds & FATCA Matrices</td>
+                        <td><span class="status-indicator status-active">Active Engine</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>India (IN)</strong></td>
+                        <td>GST compliance, Equalisation Levy, and FEMA Guidelines</td>
+                        <td><span class="status-indicator status-active">Active Engine</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Singapore (SG)</strong></td>
+                        <td>ACRA Compliance Matrices & Local Corporate Systems</td>
+                        <td><span class="status-indicator status-pending">Testing Phase</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="docs" class="section-padding">
+            <div class="section-header">
+                <h2>Technical & Architectural Framework</h2>
+                <p>Deep-dive documentation regarding Kautilya AI's analytical foundation.</p>
+            </div>
+            <div class="docs-container">
+                <div class="docs-block">
+                    <h3>1. Analytical Ingestion Pipeline</h3>
+                    <p>The platform executes deterministic evaluation routines over non-structured legal syntax using specialized vector parsing. Upon receiving an endpoint payload, text structures are tokenized to map distinct operational obligations against local legal records.</p>
+                </div>
+                <div class="docs-block">
+                    <h3>2. Threshold Mathematical Modelling</h3>
+                    <p>To identify micro-transaction thresholds across varying sovereign domains, the ledger processes balance sheets against real-time regulatory boundaries. The predictive boundary assessment follows standard risk parameters to detect impending filing deadlines.</p>
+                </div>
+                <div class="docs-block">
+                    <h3>3. Isolation & Operational Security</h3>
+                    <p>Data privacy maintains maximum enterprise standards. No legal text payloads or individual corporate profiles are cached or transferred beyond the localized sandboxed session, ensuring compliance with strict global data-sovereignty standards.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        document.getElementById('mainCta').addEventListener('click', () => {
+            document.getElementById('dropZoneContainer').scrollIntoView({ behavior: 'smooth' });
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

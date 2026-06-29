@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kautilya AI | Regulatory Ledger</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="ledger.css">
+</head>
+<body>
+
+    <header>
+        <div class="container nav-wrapper">
+            <div class="logo">Kautilya<span>AI</span></div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="dashboard.html">Nexus Telemetry</a></li>
+                    <li><a href="contract.html">Contract Interrogator</a></li>
+                </ul>
+            </nav>
+            <div>
+                <span class="pulse-indicator">● Ledger Ingestion Node Online</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="container ledger-layout">
+        <section class="control-header-panel">
+            <div class="meta-block">
+                <h2>Autonomous Cross-Border Regulatory Node</h2>
+                <p>Tracking inbound multi-jurisdictional settlement layers against dynamic global frameworks.</p>
+            </div>
+            <button class="live-stream-btn" id="toggleLedgerStream">Stream Live Remittances</button>
+        </section>
+
+        <section class="ledger-table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>REFERENCE ID</th>
+                        <th>INWARD REMITTANCE</th>
+                        <th>SENDER IDENTITY</th>
+                        <th>COMPLIANCE VECTOR</th>
+                        <th>ACTION REQUIREMENT</th>
+                        <th>STATE</th>
+                    </tr>
+                </thead>
+                <tbody id="ledgerBody">
+                    <tr>
+                        <td colspan="6" class="empty-row" id="initialLedgerState">Awaiting transmission stream initialization matrix signals.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <script src="ledger-engine.js"></script>
+</body>
+</html>

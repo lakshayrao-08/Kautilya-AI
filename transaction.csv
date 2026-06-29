@@ -1,0 +1,6 @@
+transaction_id,amount,country,currency,timestamp
+TXN-101,48000,United States,USD,2026-06-15
+TXN-102,12000,European Union,EUR,2026-06-16
+TXN-103,44000,United States,USD,2026-06-18
+TXN-104,2150000,India,INR,2026-06-20
+TXN-105,200000,India,INR,2026-06-22

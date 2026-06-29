@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kautilya AI | Contract Interrogator</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="contract.css">
+</head>
+<body>
+
+    <header>
+        <div class="container nav-wrapper">
+            <div class="logo">Kautilya<span>AI</span></div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="dashboard.html">Nexus Telemetry</a></li>
+                    <li><a href="#" class="active">Contract Interrogator</a></li>
+                </ul>
+            </nav>
+            <div>
+                <span class="pulse-indicator">● NLP Model Node Active</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="container main-layout">
+        <section class="workspace-panel">
+            <div class="panel-header">
+                <h2>Cross-Border Agreement Ingestion</h2>
+                <p>Paste legal provisions or target clauses to execute token risk parsing vectors.</p>
+            </div>
+            
+            <textarea id="contractInput" placeholder="Paste the legal contract clauses here to run Kautilya intelligence analysis protocol..."></textarea>
+            
+            <div class="action-bar">
+                <button class="preset-btn" id="loadDummyMSA">Load Dummy Global MSA</button>
+                <button class="analyze-btn" id="analyzeContractBtn">Execute NLP Interrogation</button>
+            </div>
+        </section>
+
+        <section class="analysis-panel">
+            <div class="panel-header">
+                <h2>Interrogation Diagnostics</h2>
+                <p>Structural risk metrics and deep semantic violation isolation outputs.</p>
+            </div>
+
+            <div class="risk-summary-grid" id="riskSummary" style="display: none;">
+                <div class="risk-metric-box">
+                    <span class="metric-title">TOTAL COMPLIANCE THREATS</span>
+                    <span class="metric-num text-red" id="threatCount">0</span>
+                </div>
+                <div class="risk-metric-box">
+                    <span class="metric-title">DATA ISOLATION SCORE</span>
+                    <span class="metric-num text-amber" id="isolationScore">100%</span>
+                </div>
+                <div class="risk-metric-box">
+                    <span class="metric-title">SEVERITY RATIO</span>
+                    <span class="metric-num text-blue" id="severityRatio">0.0</span>
+                </div>
+            </div>
+
+            <div class="results-stream" id="resultsStream">
+                <div class="empty-state">
+                    <span>🔍</span>
+                    <p>Awaiting text ingestion matrix execution strings.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="contract-engine.js"></script>
+</body>
+</html>
