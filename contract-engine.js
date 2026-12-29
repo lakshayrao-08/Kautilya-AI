@@ -9,7 +9,7 @@ const severityRatio = document.getElementById('severityRatio');
 
 const sampleMSA = `MASTER SERVICES AGREEMENT
 Section 4.2: Data Operations & Transits
-The Contractor explicitly agrees to process and archive all target consumer ledger transaction databases within server nodes physically hosted in Virginia, United States. Cross-border synchronization loops shall execute dynamically across public network structures without secondary proxy encryption routines.
+The Contractor explicitly agrees to process and archive all target consumer ledger transaction databases within server nodes physically  United States. Cross-border synchronization loops shall execute dynamically across public network structures without secondary proxy encryption routines.
 
 Section 9.1: Jurisdictional Overrides & Liabilities
 In the event of contractual interpretation disputes, the corporate operations shall be regulated under unilateral sovereign boundaries of the state systems of Delaware, fully bypassing any unified multi-regional global arbitration matrices or local privacy mandates outside the explicit operational territory.`;
