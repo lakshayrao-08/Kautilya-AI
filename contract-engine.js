@@ -16,7 +16,7 @@ In the event of contractual interpretation disputes, the corporate operations sh
 
 const analyticalRules = [
     {
-        pattern: "servers nodes physically hosted in Virginia",
+        pattern: "servers nodes physically hosted ",
         type: "CRITICAL COMPLIANCE VIOLATION",
         law: "EU GDPR Art. 44 (Cross-Border Data Flows)",
         severity: "HIGH",
